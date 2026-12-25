@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "<slug>",
+  "title": "<Título de la campaña>",
+  "createdAt": "<YYYY-MM-DD>",
+  "style": {
+    "brand_id": "{{DEFAULT_BRAND_ID}}",
+    "override_path": "05_style_spec.json"
+  },
+  "gates": {
+    "gate1_strategy": { "approved": false, "date": null },
+    "gate2_script_style_storyboard": { "approved": false, "date": null },
+    "gate3_production_plan": { "approved": false, "date": null }
+  },
+  "phases": {
+    "investigacion": "pending",
+    "competencia": "pending",
+    "estrategia": "pending",
+    "guion": "pending",
+    "estilo": "pending",
+    "storyboard": "pending",
+    "produccion": "pending",
+    "qa": "pending",
+    "packaging": "pending",
+    "repurpose": "pending",
+    "aprendizaje": "pending"
+  }
+}

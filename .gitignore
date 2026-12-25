@@ -1,0 +1,38 @@
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+studio.config.json
+
+# Medios y salidas pesadas del estudio (NUNCA subir a git)
+raw/
+out/
+audio/
+transcript/
+xml/
+assets/
+campaigns/*
+!campaigns/_template/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.onnx
+
+# Dependencias y caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.hyperframes/
+.videoai-runtime/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini

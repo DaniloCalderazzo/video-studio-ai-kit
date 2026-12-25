@@ -1,0 +1,22 @@
+{
+  "studioName": "MiVideoStudio",
+  "skillPrefix": "vs",
+  "brand": {
+    "brand_id": "mi-canal",
+    "name": "Mi Canal",
+    "handle": "@mi_canal",
+    "niche": "Educativo / Divulgación editorial",
+    "palette": {
+      "primary": "#1F2937",
+      "primaryDeep": "#0F172A",
+      "accent": "#D97706",
+      "accentWarm": "#F59E0B",
+      "panel": "#F5F1EA",
+      "ink": "#111827"
+    },
+    "forbidden_colors": ["neón estridente", "degradados genéricos"]
+  },
+  "studioDir": "./MiVideoStudio",
+  "runtimeDir": "~/.videoai-runtime",
+  "initGit": true
+}

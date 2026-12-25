@@ -1,0 +1,29 @@
+{
+  "brand_id": "default_organic",
+  "name": "Marca Base Orgánica Editorial",
+  "handle": "{{DEFAULT_HANDLE}}",
+  "niche": "Creador / Educación / Productividad / Estilo editorial cálido",
+  "palette": {
+    "olive": "#435F3A",
+    "oliveMid": "#32482B",
+    "oliveDeep": "#1E2D1A",
+    "oliveShadow": "#141F11",
+    "terracotta": "#A84F2A",
+    "terracottaWarm": "#C25E34",
+    "terracottaDeep": "#843B1D",
+    "oat": "#D7C3A1",
+    "oatPanel": "#EFE5D3",
+    "parchment": "#F4EDE1",
+    "ink": "#1E2D1A",
+    "inkMuted": "#4C5A46",
+    "borderOat": "rgba(215, 195, 161, 0.45)",
+    "borderOatStrong": "rgba(215, 195, 161, 0.78)",
+    "borderOlive": "rgba(67, 95, 58, 0.28)"
+  },
+  "forbidden_colors": [
+    "Morados/cianes neón IA genérico",
+    "#FFFFFF puro y #000000 puro",
+    "Azules corporativos fríos",
+    "Fosforitos saturados"
+  ]
+}

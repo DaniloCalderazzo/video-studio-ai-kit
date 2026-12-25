@@ -1,0 +1,26 @@
+{
+  "brand_id": "nombre-cuenta-o-marca",
+  "name": "Nombre visible de la cuenta o marca",
+  "handle": "@tu_cuenta",
+  "niche": "Nicho / tono visual de esta cuenta",
+  "palette": {
+    "olive": "#1F2937",
+    "oliveMid": "#111827",
+    "oliveDeep": "#0F172A",
+    "oliveShadow": "#090D16",
+    "terracotta": "#D97706",
+    "terracottaWarm": "#F59E0B",
+    "terracottaDeep": "#B45309",
+    "oat": "#E5D5B7",
+    "oatPanel": "#F5F1EA",
+    "parchment": "#F8F6F2",
+    "ink": "#111827",
+    "inkMuted": "#4B5563",
+    "borderOat": "rgba(229, 213, 183, 0.42)",
+    "borderOatStrong": "rgba(229, 213, 183, 0.75)",
+    "borderOlive": "rgba(31, 41, 55, 0.24)"
+  },
+  "forbidden_colors": [
+    "Colores a evitar en esta cuenta"
+  ]
+}
